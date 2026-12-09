@@ -5,6 +5,9 @@
 [submodule "awdb"]
 	path = awdb
 	url = https://github.com/kbvernon/awdb
+[submodule "rextendr"]
+	path = rextendr
+	url = https://github.com/cran/rextendr
 [submodule "tera"]
 	path = tera
 	url = https://github.com/kbvernon/tera-r
